@@ -1,0 +1,21 @@
+VAALCARE SURGERY  AND CLINIC — WEBSITE PROJECT REPORT
+
+Project purpose
+This student website demonstrates an informational healthcare website with Home, About Us and Contact Us pages. VaalCare and its contact details are illustrative and do not represent a verified medical practice.
+
+Planning and structure
+The sitemap contains index.html, about.html and contact.html. All pages use the same header, linked logo, navigation menu and footer. The colour scheme uses navy blue, teal and white for consistency and readable contrast.
+
+Development
+The website uses HTML5 and an external CSS stylesheet. It includes semantic page elements, headings, lists, a table of example operating hours, images with alternative text, educational video embeds, external health resource links and an enquiry form that opens an email application. Simple CSS rules support narrow screens. The pages do not use PHP, JavaScript or a database.
+
+Challenges and solutions
+The original project presented appointment confirmations without an email or database service. The revised project avoids that claim and uses an illustrative general enquiry form. A table and healthcare educational media were added to match the assessment's HTML requirements. The navigation and page styles were made consistent.
+
+Testing and limitations
+Review each page locally in a browser and check links, form behaviour and small-screen layout. YouTube videos and external websites require an internet connection and may be restricted by the provider. The enquiry form requires an installed or configured email application and an actual recipient address before use. The website is an academic demonstration, not a live clinic or appointment system.
+
+Additional Functionality
+JavaScript is used for three useful interactive features: showing or hiding Afrikaans content, showing or hiding the operating-hours table, and checking required enquiry fields before submission.
+
+PHP is used on the enquiry form. The contact page submits form information to process_enquiry.php, which validates the submitted values and displays a confirmation page. The demonstration does not store patient or medical information in a database.
